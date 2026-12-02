@@ -1,6 +1,6 @@
 # Online-Examination-System
-# Reg No: 212225230038
-# Name: BUSHPIKA C
+# Reg No: 212224230048
+# Name: DAKSHA C
 # Date: 01.12.2026
 
 
